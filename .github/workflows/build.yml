@@ -21,9 +21,10 @@ jobs:
 
       - name: Build
         run: gradle build
+        working-directory: CreativeSurvival
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: CreativeSurvival
-          path: build/libs/*.jar
+          path: CreativeSurvival/build/libs/*.jar
